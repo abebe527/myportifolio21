@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <div class="nav">
+        <div class="logo">
+            <h1>My Portfolio</h1>
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">My Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <!-- Hamburger Button -->
+        <div class="hamburger" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#home" onclick="toggleMenu()">Home</a>
+        <a href="#about" onclick="toggleMenu()">About</a>
+        <a href="#services" onclick="toggleMenu()">My Services</a>
+        <a href="#contact" onclick="toggleMenu()">Contact</a>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="main">
+
+        <!-- HERO SECTION -->
+        <div class="hero" id="home">
+
+            <!-- Profile Image -->
+            <img src="profile.jpg" alt="My Profile" class="profile">
+
+            <h3>Hi, I’m Abebe tadesse</h3>
+            <p>A passionate Web Developer & Designer who builds modern, clean, and responsive websites.</p>
+
+            <a href="#services" class="button">View My Services</a>
+        </div>
+
+        <!-- ABOUT SECTION -->
+        <div class="about" id="about">
+            <h3>Who I Am</h3>
+            <hr>
+
+            <p>I’m a self-motivated web developer with strong interest in front-end development, UI/UX design,
+               and building powerful web applications. I love turning ideas into real digital solutions.
+            </p>
+
+            <h3>What I Do</h3>
+            <hr>
+            <ul>
+                <li>Front-end Web Development</li>
+                <li>Website Design & Redesign</li>
+                <li>Responsive UI/UX Development</li>
+                <li>Basic PHP & MySQL Back-end</li>
+            </ul>
+
+            <h3>My Goals</h3>
+            <p>To grow into a full-stack web developer and build impactful digital products.</p>
+        </div>
+
+        <!-- SERVICES SECTION -->
+        <div class="service" id="services">
+            <h3>My Services</h3>
+            <hr>
+
+            <h4>1. Web Design</h4>
+            <p>Modern, responsive, and clean website designs.</p>
+
+            <h3>2. Web Development</h3>
+            <p>Secure and custom websites using HTML, CSS, JS, PHP & MySQL.</p>
+
+            <h3>3. Website Maintenance</h3>
+            <p>Bug fixing, updates, content management, and performance boost.</p>
+        </div>
+
+        <!-- CONTACT SECTION -->
+        <div class="contact" id="contact">
+            <h3>Get in Touch</h3>
+            <hr>
+
+            <p>Email: <strong>abebe tadesse96@gmail.com</strong></p>
+            <p>Phone: <strong>+251 925881785</strong></p>
+            <p>Location: <strong>dessie, Ethiopia</strong></p>
+
+            <h3>Send Message</h3>
+
+            <form method="post" onsubmit="formvalidation()">
+                <fieldset>
+                    <legend>Send Me a Message</legend>
+
+                    <input type="text" placeholder="Enter Message Title" id="title">
+                    <input type="text" placeholder="Enter Email" id="em">
+                    <textarea placeholder="Enter Your Message" id="mess"></textarea>
+                    <input type="submit" value="Send Message">
+                </fieldset>
+            </form>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        <p>&copy; All Rights Reserved.</p>
+        <p>Developed by: abebe . | <Email:abebetadesse96></Email:abebetadesse96>@gmail.com</p>
+    </div>
+    <!-- JAVASCRIPT -->
+    <script type="text/javascript" src="script.js"></script>
+</body>
+</html>
